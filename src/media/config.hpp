@@ -24,7 +24,7 @@ class A2DPSource;
 class BtstackA2DPSource;
 } // namespace Totem::AudioSource::detail
 
-inline constexpr bool enableFftDebugDisplay = true;
+inline constexpr bool enableFftDebugDisplay = false;
 
 inline Totem::LedPwm::Config ledPwmConfig{
     .task =
